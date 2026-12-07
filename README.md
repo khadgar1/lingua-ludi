@@ -28,9 +28,9 @@ The skill stops and waits for you at every decision that gives the translation i
 
 ## Cost, honestly
 
-Translating a whole game uses a lot of AI usage, and how much depends heavily on the game. Fragmented text costs more than its word count suggests. The skill measures the game first and tells you before starting.
+Translating a whole game uses a lot of AI usage, and how much depends less on the number of words than on the shape of the text. Many long, linear sentences are the lightest case. A few words broken into fragments, with variables and tight space on screen, can weigh more, because every piece needs checking.
 
-It was built and tested on a Claude Max plan. As one real reference, about 30,000 words per round cost about 12 points of session usage and 1 to 2 points of weekly usage, with sub-agents.
+It was built and tested on a Claude Max plan. The measures taken so far are not clean, because other work was always running at the same time, so take them as an order of magnitude: a round of about 30,000 words used roughly a dozen points of session usage and one or two points of weekly usage, with sub-agents. The skill measures the game before starting and again after the first round, and tells you.
 
 On a Pro plan it can work, but it is a risk with big or fragmented games: you are likely to hit usage limits often and spread the work over many sessions. Start with the pilot and measure before committing to the whole game.
 
@@ -45,13 +45,11 @@ This is the normal life of fan translations, not a defect of this method. Player
 
 ## Where it was tested
 
-The method has been used on several complete or nearly complete translations, on macOS:
+The method has been used on more than a dozen complete translations, on macOS: Steam games native on Mac, Windows games through CrossOver, and one Windows game sold outside Steam. The games store their text in very different ways (Unity with several localization systems, LÖVE, Electron, plain JSON and XML). The method does not depend on one engine; only the extractor changes.
 
-- Steam games running natively on Mac, for example Book of Hours, and others;
-- Windows Steam games running on Mac through CrossOver, for example Wall Street Raider;
-- a Windows game sold outside Steam, through CrossOver: Capitalism Lab.
+One studio added the translation to the official game, in a beta update, the day after receiving it.
 
-The games store their text in very different ways (JSON, XML, Unity archives, an engine that builds sentences from fragments). The method does not depend on one engine; only the extractor changes.
+Each game has a short card in [CASES.md](CASES.md): how the text was made, which path was taken, how it went.
 
 It should work the same way on Windows and Linux, and with other stores, but that has not been verified. If you try it there, a report is welcome.
 
@@ -73,7 +71,7 @@ Please read this.
 
 - This skill provides a method and scripts. It contains no game content and distributes none.
 - You are responsible for what you translate and share: respecting the game's license, the rules of the platform where you publish, and the rights of the developers.
-- Do not use it on games with online anti-cheat or integrity checks. Modified files can get your account banned.
+- Do not use it on games with anti-cheat, or on online games whose servers check your files: modified files can get your account banned.
 - Always back up before touching game files. The scripts help, but there is no guarantee that a game will not break.
 - Declare the use of AI where you publish. Some platforms require it.
 - If developers ask you to remove a translation, remove it.
