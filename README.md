@@ -24,7 +24,7 @@ The skill stops and waits for you at every decision that gives the translation i
 
 - It does not translate "any game in one click". Every engine stores text in its own way, and extraction has to be understood game by game. The method is reusable; the extractor for your game is written with you.
 - It does not distribute game files. Only translated text and the tools to apply it to a copy you already own.
-- It does not decide for you.
+- It does not choose the glossary or the tone. Those stay with you.
 
 ## Cost, honestly
 
@@ -80,7 +80,7 @@ The software is provided as is, without warranty of any kind, as stated in the l
 
 ## For professional translators
 
-Part of this may be useful even if you translate everything by hand: the checks for placeholders, tags and line breaks, the lexicon that finds inconsistent renderings, the tool that takes a tester's screenshot back to its string. See `skills/lingua-ludi/references/08-for-translators.md`. It is written with respect for your work. Many games will never pay for a translation into a smaller language; that is the gap this was made for.
+Part of this may be useful even if you translate everything by hand: the checks for placeholders, tags and line breaks, the lexicon that finds inconsistent renderings, the tool that takes a tester's screenshot back to its string. See `skills/lingua-ludi/references/08-for-translators.md`. It is written with respect for your work. Many games will never pay for a translation into a smaller language, and this skill was made for those games.
 
 ## About the scripts
 
